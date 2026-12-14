@@ -5,3 +5,4 @@ chroma_db/
 data/
 !sample_data/
 !sample_data/README.md
+.vscode/
