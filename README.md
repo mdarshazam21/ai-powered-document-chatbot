@@ -26,3 +26,12 @@ A Retrieval-Augmented Generation (RAG) application that lets users upload PDF do
 - ChromaDB
 - pypdf
 - python-dotenv
+
+## Setup
+
+1. Install Python 3.14.
+2. Create and activate a virtual environment.
+3. Install dependencies: `python -m pip install -r requirements.txt`
+4. Create a `.env` file containing `GOOGLE_API_KEY=your_key_here`.
+5. Add PDFs to `data/` and run `python ingest.py --reset`.
+6. Start the app: `python -m streamlit run app.py`
